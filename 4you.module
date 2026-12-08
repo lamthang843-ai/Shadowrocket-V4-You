@@ -1,6 +1,6 @@
 #!name=4You Premium
 #!desc=Unlock 4You Premium
 [Script]
-4you_premium = type=http-response, pattern=^https:\/\/api\.4you\.study\/.+|^https:\/\/api\.revenuecat\.com\/.+$, script-path=https://raw.githubusercontent.com/lamthang843-ai/REPO/main/4you.js, requires-body=true, max-size=-1, timeout=60
+4you_premium = type=http-response, pattern=^https:\/\/api\.4you\.study\/v1\/user.*$, script-path=https://raw.githubusercontent.com/lamthang843-ai/REPO/main/4you.js, requires-body=true, max-size=-1, timeout=60
 [MITM]
-hostname = %APPEND% *.4you.study, api.revenuecat.com
+hostname = %APPEND% *.4you.study
